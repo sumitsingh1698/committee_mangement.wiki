@@ -1,1 +1,1 @@
-Welcome to the committee_mangement wiki!
+![](https://github.com/sumitsingh1698/committee_mangement/blob/main/Untitled%20Diagram.drawio.png)
